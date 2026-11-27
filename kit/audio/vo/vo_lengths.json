@@ -1,0 +1,35 @@
+{
+ "sr": 24000,
+ "lengths": {
+  "s1": 4.09,
+  "s2a": 1.914,
+  "s2b": 2.352,
+  "s3a": 1.864,
+  "s3b": 3.4,
+  "s4a": 2.445,
+  "s4b": 1.897,
+  "s5a": 3.507,
+  "s5b": 2.095,
+  "s6a": 2.461,
+  "s6b": 1.339,
+  "s7a": 4.525,
+  "s7b": 0.95,
+  "s7c": 1.404
+ },
+ "lines": {
+  "s1": "What if you spent an entire year pretending to be a millionaire memecoin trader?",
+  "s2a": "You make eight dollars on your first trade.",
+  "s2b": "Suddenly, you're convinced you're the next Warren Buffett.",
+  "s3a": "One month in, you haven't made any money.",
+  "s3b": "But you've developed a very impressive talent for pretending you have.",
+  "s4a": "By month three, you're calling yourself smart money.",
+  "s4b": "Despite being unable to afford lunch.",
+  "s5a": "Six months later, your portfolio is down ninety-seven percent.",
+  "s5b": "But your confidence has somehow quadrupled.",
+  "s6a": "Nine months in, you're no longer trading memecoins.",
+  "s6b": "The memecoins are trading you.",
+  "s7a": "After an entire year of pretending to be rich, you finally have something to show for it.",
+  "s7b": "You're not a millionaire.",
+  "s7c": "You're just a full-time LARPer."
+ }
+}
