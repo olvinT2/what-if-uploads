@@ -15,6 +15,7 @@ def args():
     ap.add_argument("--stills", default="")
     ap.add_argument("--anim", action="store_true")
     ap.add_argument("--start", type=int, default=0)
+    ap.add_argument("--end", type=int, default=0)
     ap.add_argument("--pct", type=int, default=50)
     ap.add_argument("--samples", type=int, default=3)
     a, _ = ap.parse_known_args()
@@ -98,6 +99,8 @@ def run(build, frames, tag, anchors=()):
     if a.anim:
         if a.start:
             s.frame_start = a.start
+        if a.end:
+            s.frame_end = a.end
         s.render.filepath = os.path.join(out, "f_")
         s.render.use_overwrite = False
         bpy.ops.render.render(animation=True)
